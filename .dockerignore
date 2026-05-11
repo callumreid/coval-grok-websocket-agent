@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env.local
+.env
+.git/
+.gitignore
+*.md
+smoke_client.py
